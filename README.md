@@ -58,14 +58,17 @@ What is Implemented :
    (Password , Name of the Owner )
 
 
+
 2) Taken user input as owner as how many items to sell in the cafe
 
    (Name of the Item , Quantities , Brand , Source)
 
 
+
 3) Taken user input of the details about each item being sold
 
    (Cost price , Selling Price , Quantities Sold)
+
    
 
 4) Menu Correction/Updation
@@ -73,9 +76,11 @@ What is Implemented :
    (Change Menu Items ,  Details)
 
 
+
 5) Added Menu verification loop
 
    (Menu confirmation , Validation , Rejection Handling)
+
 
 
 6) Calculated metrics
@@ -83,9 +88,11 @@ What is Implemented :
    (Individual item Revenue & Profit , Total Revenue & Profit , Category wise Revenue and Profit, Most Popular Item, Most Profitatble Items, Revenue  Summarizing    Report)
 
 
+
 7) Displayed options of actions for the user query
 
    (Menu creation/update , Calculate metrics)
+
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
