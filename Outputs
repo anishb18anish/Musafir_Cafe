@@ -1,0 +1,317 @@
+# Sample Output:
+
+
+
+  Hi, stranger! You look a bit familar to me..
+
+ 
+
+  Hmm.. Thought so... Have you been here since this cafe was opened?
+
+ 
+
+  Oh wait, are you the owner of this cafe?
+
+ 
+
+  I'm sorry I mistakenly thought you were some stranger!
+
+
+  Just for my sake, can you confirm your identity, master?
+
+
+  Please enter your password to open the cafe: 12345
+
+  Well done! The key to the 'Musafir Cafe' is found!
+
+
+  To confirm your name is 'Vikrant', please enter your name.
+
+  Enter your name: vikrant
+
+  Welcome Vikrant! The cafe is now opening. Select what you want to do:
+
+
+  Select '1' to start building Musafir Cafe Menu.
+
+
+  Select your choice: 1
+
+  Hey, Vikrant! Welcome to Musafir Cafe!
+
+  Your very own hilltop cafe is now open!
+
+
+  How many items are you selling? 5
+
+  List the items: Cappuccino
+
+  List the items: Cold Coffee
+
+  List the items: Veg Sandwich
+
+  List the items: Chocolate Brownie
+
+  List the items: Masala Tea
+
+  Is this your current Menu?
+
+  Menu: ['Cappuccino', 'Cold Coffee', 'Veg Sandwich', 'Chocolate Brownie', 'Masala Tea']
+
+  Yes/No:
+   yes
+
+  Menu registered successfully!
+
+
+  Select '2' to start filling details for each item.
+
+  Select your choice: 2
+
+  Great! Here is your Menu: ['Cappuccino', 'Cold Coffee', 'Veg Sandwich', 'Chocolate Brownie', 'Masala Tea']
+
+  Now, give some details about each item on the list:
+
+  For the item:
+   Cappuccino :
+
+  Enter the cost price: 60
+
+  Cost Price of Cappuccino : 60.0 /-
+  For the item:
+   Cappuccino :
+
+  Enter the selling price: 120
+
+  Selling Price of Cappuccino : 120.0 /-
+  For the item:
+   Cappuccino :
+
+  How many of these are available/sold?: 15
+
+  Units Sold: 15 units
+  Menu details registered successfully!
+
+  For the item:
+   Cold Coffee :
+
+  Enter the cost price: 50
+
+  Cost Price of Cold Coffee : 50.0 /-
+  For the item:
+   Cold Coffee :
+
+  Enter the selling price: 110
+
+  Selling Price of Cold Coffee : 110.0 /-
+  For the item:
+   Cold Coffee :
+
+  How many of these are available/sold?: 12
+
+  Units Sold: 12 units
+  Menu details registered successfully!
+
+  For the item:
+   Veg Sandwich :
+
+  Enter the cost price: 45
+
+  Cost Price of Veg Sandwich : 45.0 /-
+  For the item:
+   Veg Sandwich :
+
+  Enter the selling price: 90
+
+  Selling Price of Veg Sandwich : 90.0 /-
+  For the item:
+   Veg Sandwich :
+
+  How many of these are available/sold?: 10
+
+  Units Sold: 10 units
+  Menu details registered successfully!
+
+  For the item:
+   Chocolate Brownie :
+
+  Enter the cost price: 30
+
+  Cost Price of Chocolate Brownie : 30.0 /-
+  For the item:
+   Chocolate Brownie :
+
+  Enter the selling price: 70
+
+  Selling Price of Chocolate Brownie : 70.0 /-
+  For the item:
+   Chocolate Brownie :
+
+  How many of these are available/sold?: 8
+
+  Units Sold: 8 units
+  Menu details registered successfully!
+
+  For the item:
+   Masala Tea :
+
+  Enter the cost price: 15
+
+  Cost Price of Masala Tea : 15.0 /-
+  For the item:
+   Masala Tea :
+
+  Enter the selling price: 40
+
+  Selling Price of Masala Tea : 40.0 /-
+  For the item:
+   Masala Tea :
+
+  How many of these are available/sold?: 20
+
+  Units Sold: 20 units
+  Menu details registered successfully!
+
+
+  Select '1' to rebuild the menu.
+
+
+  Select '2' to re - enter the details.
+
+
+  Select '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'
+
+
+  Select '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'
+
+
+  Select '5' to show 'Max Revenue and Profit Item' with values
+
+
+  Select '6' to exit.
+
+  Select your choice: 2
+
+  Wrong choice entered!
+
+
+  Select '1' to rebuild the menu.
+
+
+  Select '2' to re - enter the details.
+
+
+  Select '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'
+
+
+  Select '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'
+
+
+  Select '5' to show 'Max Revenue and Profit Item' with values
+
+
+  Select '6' to exit.
+
+  Select your choice: 3
+
+  Inividual Revenue of the item Cappuccino : 1800.0 /-
+
+  Profit of the item
+   Cappuccino : 900.0 /-
+
+  Inividual Revenue of the item Cold Coffee : 1320.0 /-
+
+  Profit of the item
+   Cold Coffee : 720.0 /-
+
+  Inividual Revenue of the item Veg Sandwich : 900.0 /-
+
+  Profit of the item
+   Veg Sandwich : 450.0 /-
+
+  Inividual Revenue of the item Chocolate Brownie : 560.0 /-
+
+  Profit of the item
+   Chocolate Brownie : 320.0 /-
+
+  Inividual Revenue of the item Masala Tea : 800.0 /-
+
+  Profit of the item
+   Masala Tea : 500.0 /-
+
+  Select '1' to rebuild the menu.
+
+
+  Select '2' to re - enter the details.
+
+
+  Select '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'
+
+
+  Select '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'
+
+
+  Select '5' to show 'Max Revenue and Profit Item' with values
+
+
+  Select '6' to exit.
+
+  Select your choice: 4
+
+  Total Revenue Collected : 5380.0 /-
+
+
+  Total Profit Earned:  2890.0 /-
+
+
+  Select '1' to rebuild the menu.
+
+
+  Select '2' to re - enter the details.
+
+
+  Select '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'
+
+
+  Select '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'
+
+
+  Select '5' to show 'Max Revenue and Profit Item' with values
+
+
+  Select '6' to exit.
+
+  Select your choice: 5
+
+  Max Revenue Item: ' Cappuccino '
+
+  Max Revenue : 1800.0 /-
+
+
+  Max Profit Item: ' Cappuccino '
+
+  Max Profit : 900.0 /-
+
+
+  Select '1' to rebuild the menu.
+
+
+  Select '2' to re - enter the details.
+
+
+  Select '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'
+
+
+  Select '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'
+
+
+  Select '5' to show 'Max Revenue and Profit Item' with values
+
+
+  Select '6' to exit.
+
+  Select your choice: 6
+
+  Thank you for visiting 'Musafir Cafe' !
+
+Thank you for visiting 'Musafir Cafe' !
