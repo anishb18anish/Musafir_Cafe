@@ -1,0 +1,489 @@
+#Local Shopkeeper and his problem of profit calculation
+
+    #Name of the Shop - 'Musafir Cafe'
+    #Shop Owner - Vikrant Massey
+
+
+    #Problem Statement:
+
+''' Vikrant sells multiple items at his cafe but doesn't know how much profit and total revenue he earns. '''
+'''He asks for our help to calculate:
+    1)  'Total Revenue'
+    2)  'Amount for each item'
+    3)  'Total Revenue'
+    4)  'Total Profit'
+    5)  'Most profitable item'
+'''
+
+#Solution: 
+
+
+#Initializing variables and lists
+
+items = []
+cp_items = []
+sp_items = []
+count_items = []
+revenue_items = []
+profit_items = []
+item_count = 0
+menu_confirmation = ""
+
+
+
+'''---------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+
+
+#Input Function for the Menu items
+
+
+def input_menu():
+
+    
+    #Intro
+
+    print("\nHey, Vikrant! Welcome to Musafir Cafe!\n")
+    
+    print("Your very own hilltop cafe is now open!\n")
+
+
+
+    
+    #Taking input the number of items from the cafe owner
+    
+    item_count = int(input("\nHow many items are you selling?"))
+
+
+
+    
+    #Naming the items on the menu as user inputs
+
+    for i in range(1,item_count+1):
+        items_name = str(input("\nList the items:"))
+        items.append(items_name)
+
+
+
+    
+    #Confirming the Menu Card
+    
+    print("\nIs this your current Menu?\n")
+    print("Menu:", items)
+    menu_confirmation = str(input("\nYes/No:\n"))
+    return item_count , menu_confirmation
+  
+
+
+
+
+''' ---------------------------------------------------------------------------------------------------------------------------------------------------
+
+'''
+
+
+
+
+#Calculating metrics
+
+
+def calc_metrics():
+    
+    print("\nGreat! Here is your Menu:" , items)
+    print("\nNow, give some details about each item on the list:\n")
+
+    #Taking the cost and selling price of each item
+    
+    for i in range(0, len(items)):
+        
+        #Taking cost price as user input
+        
+        print("For the item:\n" , items[i] , ":" )
+        cp_item = float(input("\nEnter the cost price:"))
+        print("\nCost Price of", items[i] , ":" , cp_item , "/-")
+        cp_items.append(cp_item)
+
+
+        #Taking selling price as user input
+        
+        print("For the item:\n" , items[i] , ":" )
+        sp_item = float(input("\nEnter the selling price:"))
+        print("\nSelling Price of", items[i] , ":" , sp_item , "/-")
+        sp_items.append(sp_item)
+
+
+
+        #Taking count of units sold as user input
+
+        print("For the item:\n" , items[i] , ":" )
+        count_item = int(input("\nHow many of these are available/sold?:"))
+        print("\nUnits Sold:" , count_item , "units") 
+        count_items.append(count_item)
+
+
+
+        print("Menu details registered successfully!\n")
+
+
+
+
+        #Calculating Item Revenue
+        item_revenue = sp_item * count_item
+
+
+        
+        #Adding the calculated revenue to the revenue list
+        revenue_items.append(item_revenue)
+
+
+
+        #Calculating Item Profit
+        item_profit = (sp_item - cp_item) * count_item
+
+        
+        
+        #Adding the calculated profit to the profit list
+        profit_items.append(item_profit)
+
+
+
+'''---------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+
+
+
+#Dsiplaying individual item metrics
+
+
+def calc_ind_metrics():
+
+
+    #Displaying Individual revenue and Total profit
+
+    for i in range(1, item_count+1):
+        print("\nInividual Revenue of the item" , items[i-1] , ":" , revenue_items[i-1] , "/-")
+        print("\nProfit of the item\n" , items[i-1] , ":" , profit_items[i-1] , "/-")
+
+
+
+'''----------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+#If-Else condition for Menu confirmation/editing
+
+
+
+'''--------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+
+
+
+#Displaying total metrics
+
+
+
+def calc_tot_metrics():
+
+
+    #Calculating Total Metrics
+
+    total_revenue = sum(revenue_items)
+    print("\nTotal Revenue Collected :" , total_revenue , "/-\n")
+
+
+
+    
+    #Calculating Total Profit
+
+    total_profit = sum(profit_items)
+    print("\nTotal Profit Earned: " , total_profit , "/-\n")
+
+
+
+'''---------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+    
+
+
+#Calculating maximum data metrics
+
+
+
+def calc_max_metrics():
+
+    
+     #Calculating Maximum Revenue Item
+    
+    
+    max_revenue = revenue_items[0]
+    for r in revenue_items:
+        if r > max_revenue:
+            max_revenue = r
+
+    
+    #Calculating Maximum Profit Item
+
+    
+    max_profit = profit_items[0]
+    for p in profit_items:
+        if p > max_profit:
+            max_profit = p
+
+
+    
+
+    
+
+    #Calculating Maximum Revenue item with values
+    
+    x = revenue_items.index(max_revenue)
+    y = items[x]
+    print("\nMax Revenue Item:" , "'" , y , "'") 
+    print("\nMax Revenue :" , max_revenue , "/-\n")
+
+
+
+    
+    #Calculating Maximum Profit item with values
+
+    v = profit_items.index(max_profit)
+    z = items[v]
+    print("\nMax Profit Item:" ,"'" , z , "'") 
+    print("\nMax Profit :" , max_profit , "/-\n")
+
+
+
+'''----------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+#Query for the user to run the entire program
+
+
+
+password = 12345
+user_name = "vikrant"
+pw = 0
+
+
+
+
+
+def user_query():
+
+
+
+    print("Hi, stranger! You look a bit familar to me..\n")
+
+    str(input())
+    
+    print("\nHmm.. Thought so... Have you been here since this cafe was opened?\n")
+
+    str(input())
+
+    print("\nOh wait, are you the owner of this cafe?\n")
+
+    str(input())
+
+    print("\nI'm sorry I mistakenly thought you were some stranger!\n")
+
+    print("\nJust for my sake, can you confirm your identity, master?\n")
+    
+    pw = int(input("\nPlease enter your password to open the cafe:"))
+
+
+    while pw == password:
+
+        
+            print("\nWell done! The key to the 'Musafir Cafe' is found!\n")
+            print("\nTo confirm your name is 'Vikrant', please enter your name.\n")
+
+            username = str(input("Enter your name:"))
+        
+            
+
+                           
+            if username.lower() == user_name:
+                
+                print("\nWelcome Vikrant! The cafe is now opening. Select what you want to do:\n")    
+                print("\nSelect '1' to start building Musafir Cafe Menu.\n")
+
+            else: 
+                print("\nWrong username! Lets try again.")
+
+
+                q = int(input("\nSelect your choice:"))
+            
+                return q 
+
+
+
+
+
+    
+    while pw != password:
+        print("\nWrong password! Let's try again.\n")
+        
+        pw = int(input("\nPlease re-enter your password:"))
+
+
+
+        
+        while pw == password:
+
+        
+            print("\nWell done! The key to the 'Musafir Cafe' is found!\n")
+            print("\nTo confirm your name is 'Vikrant', please enter your name.\n")
+
+            username = str(input("Enter your name:"))
+            
+
+                           
+            if username.lower() == user_name:
+                
+                print("\nWelcome Vikrant! The cafe is now opening. Select what you want to do:\n")    
+                print("\nSelect '1' to start building Musafir Cafe Menu.\n")
+
+            else:
+                print("\nWrong username! Lets try again.")
+
+
+                q = int(input("\nSelect your choice:"))
+            
+                return q 
+
+
+
+
+
+
+
+
+def user_query2():
+
+    print("\nSelect '2' to start filling details for each item.\n")
+
+    w = int(input("Select your choice:"))
+    
+    return w
+    
+
+
+
+
+
+    
+def user_query3():
+
+    print("\nSelect '2' to rebuild the menu.\n")
+    print("\nSelect '3' to show 'Individual Item Metrics' : 'Revenue' and 'Profit'\n")
+    print("\nSelect '4' to show 'Total Item Metrics': 'Revenue' and 'Profit'\n")
+    print("\nSelect '5' to show 'Max Revenue and Profit Item' with values\n")
+    print("\nSelect '6' to exit.\n")
+
+    e = int(input("Select your choice:"))
+    
+    return e
+
+
+
+
+'''----------------------------------------------------------------------------------------------------------------------------------------------------
+'''
+
+
+
+
+#Query for the user 
+
+
+
+
+q = user_query()
+
+
+    
+    
+if q == 1:
+
+
+
+        
+    item_count, menu_confirmation = input_menu()
+
+    if menu_confirmation.lower() == "yes":
+        print("\nMenu registered successfully!\n")
+
+        w = user_query2()
+
+        if w == 2:
+
+            calc_metrics()
+
+            while True:
+
+                e = user_query3()
+
+                if e == 2:
+
+                    print("\nLet's rebuild your Menu!\n")
+                    
+                    items.clear()
+                    item_count , menu_confirmation = input_menu()
+
+                elif e == 3:
+
+                    calc_ind_metrics()
+
+                elif e == 4:
+
+                    calc_tot_metrics()
+
+                elif e == 5:
+
+                    calc_max_metrics()
+
+                elif e == 6:
+
+                    print("\nThank you for visiting 'Musafir Cafe' !\n")
+
+                    break 
+
+                else:
+
+                    print("\nWrong choice entered!\n")
+
+
+
+        
+        
+    elif menu_confirmation.lower() == "no":
+
+    
+        print("\nWant to change/edit your Menu?")
+        a = str(input("Yes/No:"))
+        if a.lower() == 'yes':
+            print("\nNo worries, let's rebuild your Menu!")
+            items.clear()
+            input_menu()
+
+
+        
+        
+    else:
+
+    
+        print("W\nrong choice entered!")
+        print("\nPlease answer in Yes/No text form!")
+        print("\nYou have to re enter the Menu details:")
+        input_menu()
+
+            
+
