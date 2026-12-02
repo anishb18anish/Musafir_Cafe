@@ -46,46 +46,46 @@ What this Program Implements:
 
 
 
-# Solution
+  # Solution
 
 
 
 What is Implemented : 
 
 
-1) Added verification for the shop owner
+    1) Added verification for the shop owner
 
-    (Password , Name of the Owner )
-
-
-2) Taken user input as owner as how many items to sell in the cafe
-
-   ( Name of the Item , Quantities , Brand , Source)
+       (Password , Name of the Owner )
 
 
-3) Taken user input of the details about each item being sold
+    2) Taken user input as owner as how many items to sell in the cafe
 
-   (Cost price , Selling Price , Quantities Sold)
+       (Name of the Item , Quantities , Brand , Source)
+
+
+    3) Taken user input of the details about each item being sold
+
+       (Cost price , Selling Price , Quantities Sold)
    
 
-4) Menu Correction/Updation
+    4) Menu Correction/Updation
 
-   (Change Menu Items ,  Details)
-
-
-5) Added Menu verification loop
-
-   (Menu confirmation , Validation , Rejection Handling)
+       (Change Menu Items ,  Details)
 
 
-6) Calculated metrics
+    5) Added Menu verification loop
 
-   (Individual item Revenue & Profit , Total Revenue & Profit , Category wise Revenue and Profit, Most Popular Item, Most Profitatble Items, Revenue Summarizing    Report)
+       (Menu confirmation , Validation , Rejection Handling)
 
 
-7) Displayed options of actions for the user query
+    6) Calculated metrics
 
-   (Menu creation/update , Calculate metrics)
+       (Individual item Revenue & Profit , Total Revenue & Profit , Category wise Revenue and Profit, Most Popular Item, Most Profitatble Items, Revenue  Summarizing    Report)
+
+
+    7) Displayed options of actions for the user query
+
+       (Menu creation/update , Calculate metrics)
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -97,7 +97,7 @@ What is Implemented :
 
 
 
-What needs to be added:
+What needs to be Added:
 
 1) Category wise metrics calculation
 
